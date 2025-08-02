@@ -51,9 +51,9 @@ while (exibirMenu)
             Console.WriteLine("Opção inválida");
             break;
     }
-
+    //altera para readkey ao inves de readLine a mensagem fazer mais sentido
     Console.WriteLine("Pressione uma tecla para continuar");
-    Console.ReadLine();
+    Console.ReadKey();
 }
 
 Console.WriteLine("O programa se encerrou");
